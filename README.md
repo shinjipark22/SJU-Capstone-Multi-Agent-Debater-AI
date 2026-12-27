@@ -91,7 +91,7 @@ flowchart TD
 
 ![모델 비교](artifacts/model_comparison_llm.png)
 
-프롬프트와 파이프라인을 고친 뒤 같은 32B 모델의 평균은 3.51점에서 4.68점으로 올랐다.
+프롬프트와 파이프라인을 고친 뒤 같은 32B 모델의 평균은 3.51점에서 4.68점으로 올랐다. 고치기 전과 후를 같은 48개 조건으로 돌리고 같은 루브릭으로 채점했다.
 
 ![프롬프트 개선 전후](artifacts/baseline_vs_tuned_llm.png)
 
